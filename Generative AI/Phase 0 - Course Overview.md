@@ -30,7 +30,7 @@ Students learn:
 - HOW to optimize them
 - HOW to debug them
 
-—not just how to call APIs.
+not just how to call APIs.
 
 ### 2. Python-Centric
 
@@ -44,13 +44,7 @@ Every lesson includes:
 
 ### 3. Project-Based Learning
 
-Every:
-
-- lesson,
-- module,
-- and milestone
-
-includes:
+Every lesson, module, and milestone includes:
 
 - hands-on implementation,
 - case study,
