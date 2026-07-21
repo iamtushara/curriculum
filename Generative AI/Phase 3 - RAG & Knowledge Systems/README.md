@@ -6,7 +6,7 @@
 
 ## Why This Phase Exists
 
-> Most enterprise AI systems today are RAG systems. However, production RAG > requires far more than vector databases and embeddings. Students must understand:
+> Most enterprise AI systems today are RAG systems. However, production RAG requires far more than vector databases and embeddings. Students must understand:
 >
 > - ingestion,
 > - chunking,
